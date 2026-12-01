@@ -2,6 +2,8 @@
 
 本地全景图查看器。双击运行，独立窗口，不用开浏览器，也不用装 Node 或任何运行环境。
 
+作者 B 站：[吉客AI / Jeek AI](https://space.bilibili.com/3706973113551694)
+
 支持等距柱状全景（equirectangular）、立方体贴图（cubemap）和视频，打开即可拖拽查看。
 
 ## 功能
