@@ -20,7 +20,7 @@
     示例: 全景相机拍摄的视频
 
 【多分辨率全景】 -> panoramas\multires\
-    放入 pannellum 多分辨率目录(含 JSON 配置与瓦片), 如:
+    放入多分辨率目录(含 JSON 配置与瓦片), 如:
       mypano\mypano.json
       mypano\1\...  mypano\2\...  (瓦片层级目录)
 

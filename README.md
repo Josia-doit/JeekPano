@@ -68,5 +68,3 @@ npm start
 ## 许可证
 
 JeekPano 采用 MIT 许可证，详见 `COPYING`。
-
-核心渲染代码衍生自 Pannellum（作者 Matthew Petroff，MIT 许可证），其版权声明按许可证要求完整保留在 `COPYING` 和源码文件头中。
