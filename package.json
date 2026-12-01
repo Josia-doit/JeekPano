@@ -1,0 +1,51 @@
+{
+  "name": "jeekpano",
+  "description": "JeekPano - a lightweight local panorama viewer with cubemap, video and multires support.",
+  "version": "1.0.0",
+  "bugs": {
+    "url": "https://space.bilibili.com/3706973113551694"
+  },
+  "author": {
+    "name": "Jeek AI",
+    "url": "https://space.bilibili.com/3706973113551694"
+  },
+  "license": "MIT",
+  "main": "app/main.js",
+  "keywords": [
+    "panorama",
+    "viewer"
+  ],
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0",
+    "png-to-ico": "^3.0.2",
+    "sharp": "^0.35.6"
+  },
+  "build": {
+    "appId": "com.jeekai.jeekpano",
+    "productName": "JeekPano",
+    "asar": true,
+    "files": [
+      "app/**/*",
+      "tools/static_server.js",
+      "tools/scan_manifest.js",
+      "viewer.html",
+      "src/**/*"
+    ],
+    "win": {
+      "target": "dir",
+      "icon": "app/icon.ico"
+    },
+    "linux": {
+      "icon": "app/icon.ico"
+    },
+    "mac": {
+      "icon": "app/icon.ico"
+    },
+    "afterPack": "tools/after_pack.js"
+  }
+}
